@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JARVIS · Privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #1d1d1b; }
+  h1 { font-size: 1.6em; margin-bottom: 0; } .muted { color: #6b6b66; }
+  @media (prefers-color-scheme: dark) { body { background: #141413; color: #ececea; } .muted { color: #9a9a94; } }
+</style>
+</head>
+<body>
+<h1>JARVIS</h1>
+<p class="muted">Privacy policy · last updated 19 December 2026</p>
+
+<p>JARVIS is a personal assistant built and used by one person for their own accounts. It is not offered
+to the public, and no one else's data is processed.</p>
+
+<h2>What it accesses</h2>
+<p>With the account owner's consent, JARVIS reads Gmail with read-only access (<code>gmail.readonly</code>)
+and the account's email address. It cannot send, delete or change mail.</p>
+
+<h2>What it does with it</h2>
+<ul>
+  <li>Sorts incoming mail into important, read-later and skipped, and turns dates in mail (deadlines,
+    exams, meetings) into the owner's own reminders and tasks.</li>
+  <li>Stores the sender, subject, a short preview and the text of non-skipped mail in the owner's private
+    database, so the owner can read it in the JARVIS app. Mail is deleted from it after at most 45 days,
+    except mails the owner chooses to keep.</li>
+  <li>For mail its rules cannot sort, it may send a short excerpt to an AI model (OpenAI API) to get a
+    one-line summary and any dates. Links, email addresses, phone and account numbers, money amounts and
+    ID-like codes are masked first, and mail that looks sensitive (sign-in alerts, payments, medical,
+    identity documents) is never sent.</li>
+</ul>
+
+<h2>What it never does</h2>
+<ul>
+  <li>Share, sell or publish Gmail data, or use it for advertising.</li>
+  <li>Use Gmail data to train AI models.</li>
+  <li>Let anyone other than the account owner see the data.</li>
+</ul>
+<p>JARVIS's use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Removing access</h2>
+<p>Access can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; JARVIS then stops
+reading that account, and its stored mail is deleted within 45 days.</p>
+</body>
+</html>
